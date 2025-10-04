@@ -1,0 +1,22 @@
+<div class="container mx-auto px-4 py-8">
+  <h1 class="text-3xl font-bold mb-6">Real-Time Chat Application</h1>
+  
+  <div class="card bg-base-200 shadow-xl">
+    <div class="card-body">
+      <h2 class="card-title">Chat Room - Lobby</h2>
+      
+      <div id="messages" class="h-96 overflow-y-auto bg-base-100 p-4 rounded-lg mb-4">
+      </div>
+      
+      <div class="flex gap-2">
+        <input type="text" id="username" placeholder="Your name" class="input input-bordered w-32" />
+        <input type="text" id="message-input" placeholder="Type a message..." class="input input-bordered flex-1" />
+        <button id="send-btn" class="btn btn-primary">Send</button>
+      </div>
+      
+      <div class="text-sm text-base-content/60 mt-2">
+        Status: <span id="status" class="font-semibold">Connecting...</span>
+      </div>
+    </div>
+  </div>
+</div>
